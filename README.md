@@ -1,2 +1,17 @@
 # Ghost-chat
-chat privatly no one will gear you
+ghost chat is an chat that runs only in terminal 
+
+## To start host
+```bash
+python3 ghostchat/ghostchat.py host --name somename
+```
+It also would generate special key to connect to chat and every trafic goes through an tor
+
+## To connect
+```bash
+python3 ghostchat/ghostchat.py join --name nameofchat
+```
+and then you paste the key
+/quit - to quit
+/clean - clean all your messages
+/who - to see all peoples in chat
