@@ -3,7 +3,7 @@ ghost chat is an chat that runs only in terminal
 
 ## To start host
 ```bash
-python3 ghostchat/ghostchat.py host --name somename
+python3 ghostchat/ghostchat.py host --name nameofchat
 ```
 It also would generate special key to connect to chat and every trafic goes through an tor
 
