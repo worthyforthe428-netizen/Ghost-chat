@@ -1,5 +1,8 @@
 # Ghost-chat
 ghost chat is an chat that runs only in terminal 
+- own invite room
+- no gui
+- open code
 
 ## To start host
 ```bash
